@@ -12,7 +12,7 @@
     "prebuild": "node scripts/check-react-versions.mjs"
   },
   "dependencies": {
-    "@tomny-dev/uzi": "0.13.0",
+    "@tomny-dev/uzi": "0.31.0",
     "lucide-react": "^0.511.0",
     "prettier": "^3.5.3",
     "react": "19.3.1",

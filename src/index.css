@@ -10,7 +10,7 @@ html {
 
 body {
   min-width: 320px;
-  min-height: 100vh;
+  min-height: var(--uzi-viewport-height);
   background: var(--uzi-surface-canvas);
   color: var(--uzi-text-primary);
 }
@@ -19,9 +19,10 @@ a {
   color: inherit;
 }
 
-#root,
 .portfolio-app {
-  min-height: 100vh;
+  --uzi-marketing-background: var(--uzi-surface-canvas);
+  --uzi-content-width: 64rem;
+  --uzi-gutter: clamp(1rem, 3vw, 2rem);
 }
 
 .site-brand {
@@ -38,6 +39,7 @@ a {
 }
 
 .portfolio-section {
+  scroll-margin-top: var(--uzi-sticky-offset);
   padding-top: var(--uzi-space-6);
   padding-bottom: 0;
 }

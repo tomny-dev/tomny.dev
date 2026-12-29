@@ -4,7 +4,7 @@ import {
   AvatarImage,
   Surface,
   Inline,
-  PageContainer,
+  MarketingContainer,
   Pill,
   SectionHeader,
   Stack,
@@ -28,7 +28,7 @@ const interests = [
 const About = () => {
   return (
     <section aria-label="About me">
-      <PageContainer maxWidth="md" className="portfolio-section">
+      <MarketingContainer className="portfolio-section">
         <Surface level="subtle" padding="lg" radius="lg">
           <Stack gap="lg">
             <SectionHeader title="About Me" />
@@ -66,7 +66,7 @@ const About = () => {
             </div>
           </Stack>
         </Surface>
-      </PageContainer>
+      </MarketingContainer>
     </section>
   );
 };
