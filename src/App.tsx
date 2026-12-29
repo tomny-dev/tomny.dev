@@ -1,16 +1,17 @@
+import { MarketingLayout } from "@tomny-dev/uzi";
 import Navbar from "./components/NavBar";
 import About from "./components/About";
 import Projects from "./components/Projects";
 
 function App() {
   return (
-    <div className="portfolio-app">
+    <MarketingLayout className="portfolio-app">
       <Navbar />
       <main className="portfolio-main">
         <About />
         <Projects />
       </main>
-    </div>
+    </MarketingLayout>
   );
 }
 
