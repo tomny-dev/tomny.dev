@@ -13,12 +13,9 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: tomny-dev/uzi/.github/actions/setup-pnpm@a46bfc6c9da576e59dd9c49b2c57f9ae4e9f3614
         with:
-          node-version: "24"
-          cache: npm
-      - name: Install locked dependencies
-        run: npm ci
+          manager: npm
       - name: Lint
         run: npm run lint
       - name: Build
